@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Black Warrior WMA",
+    "state": "Alabama",
+    "type": "WMA",
+    "acreage": 97000,
+    "activities": ["Hunting", "Hiking", "Camping"],
+    "lat": 34.3,
+    "lng": -87.3,
+    "official_link": "https://www.outdooralabama.com"
+  },
+  {
+    "name": "Chugach National Forest",
+    "state": "Alaska",
+    "type": "National Forest",
+    "acreage": 6700000,
+    "activities": ["Hiking", "Fishing", "Camping", "Kayaking"],
+    "lat": 60.5,
+    "lng": -148.5,
+    "official_link": "https://www.fs.usda.gov/chugach"
+  },
+  {
+    "name": "Conecuh National Forest",
+    "state": "Alabama",
+    "type": "National Forest",
+    "acreage": 83861,
+    "activities": ["Hunting", "Hiking", "Camping"],
+    "lat": 31.0,
+    "lng": -86.7,
+    "official_link": "https://www.fs.usda.gov/conecuh"
+  }
+]
