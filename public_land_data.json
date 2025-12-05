@@ -7,7 +7,17 @@
     "activities": ["Hunting", "Hiking", "Camping"],
     "lat": 34.3,
     "lng": -87.3,
-    "official_link": "https://www.outdooralabama.com"
+    "official_link": "https://www.outdooralabama.com/black-warrior-wildlife-management-area"
+  },
+  {
+    "name": "Conecuh National Forest",
+    "state": "Alabama",
+    "type": "National Forest",
+    "acreage": 83861,
+    "activities": ["Hunting", "Hiking", "Camping"],
+    "lat": 31.0,
+    "lng": -86.7,
+    "official_link": "https://www.fs.usda.gov/conecuh"
   },
   {
     "name": "Chugach National Forest",
@@ -20,13 +30,73 @@
     "official_link": "https://www.fs.usda.gov/chugach"
   },
   {
-    "name": "Conecuh National Forest",
-    "state": "Alabama",
+    "name": "Kenai National Wildlife Refuge",
+    "state": "Alaska",
+    "type": "National Wildlife Refuge",
+    "acreage": 1952000,
+    "activities": ["Hunting", "Fishing", "Hiking", "Camping"],
+    "lat": 60.5,
+    "lng": -151.0,
+    "official_link": "https://www.fws.gov/refuge/kenai"
+  },
+  {
+    "name": "Coconino National Forest",
+    "state": "Arizona",
     "type": "National Forest",
-    "acreage": 83861,
+    "acreage": 1826000,
     "activities": ["Hunting", "Hiking", "Camping"],
-    "lat": 31.0,
-    "lng": -86.7,
-    "official_link": "https://www.fs.usda.gov/conecuh"
+    "lat": 35.0,
+    "lng": -111.7,
+    "official_link": "https://www.fs.usda.gov/coconino"
+  },
+  {
+    "name": "Kaibab National Forest",
+    "state": "Arizona",
+    "type": "National Forest",
+    "acreage": 1300000,
+    "activities": ["Hunting", "Hiking", "Camping"],
+    "lat": 36.2,
+    "lng": -112.1,
+    "official_link": "https://www.fs.usda.gov/kaibab"
+  },
+  {
+    "name": "Ocala National Forest",
+    "state": "Florida",
+    "type": "National Forest",
+    "acreage": 383000,
+    "activities": ["Hunting", "Fishing", "Hiking", "Camping", "Kayaking"],
+    "lat": 29.2,
+    "lng": -81.7,
+    "official_link": "https://www.fs.usda.gov/ocala"
+  },
+  {
+    "name": "Apalachicola Wildlife Management Area",
+    "state": "Florida",
+    "type": "WMA",
+    "acreage": 560000,
+    "activities": ["Hunting", "Fishing", "Hiking", "Camping"],
+    "lat": 29.8,
+    "lng": -84.9,
+    "official_link": "https://myfwc.com/hunting/wma-brochures/nw/apalachicola"
+  },
+  {
+    "name": "Mark Twain National Forest",
+    "state": "Missouri",
+    "type": "National Forest",
+    "acreage": 1600000,
+    "activities": ["Hunting", "Hiking", "Camping"],
+    "lat": 37.3,
+    "lng": -91.3,
+    "official_link": "https://www.fs.usda.gov/mtnf"
+  },
+  {
+    "name": "Allegheny National Forest",
+    "state": "Pennsylvania",
+    "type": "National Forest",
+    "acreage": 513000,
+    "activities": ["Hunting", "Fishing", "Hiking", "Camping"],
+    "lat": 41.7,
+    "lng": -78.9,
+    "official_link": "https://www.fs.usda.gov/allegheny"
   }
 ]
